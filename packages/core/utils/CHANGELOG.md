@@ -1,5 +1,14 @@
 # @medusajs/utils
 
+## 2.25.9
+
+### Patch Changes
+
+- [#16826](https://github.com/medusajs/medusa/pull/16826) [`c048af3`](https://github.com/medusajs/medusa/commit/c048af36d321f3190ac8d33c9148290aace7aaf2) Thanks [@shahednasser](https://github.com/shahednasser)! - fix(utils): support enums that start with numbers in DML
+
+- Updated dependencies []:
+  - @medusajs/deps@2.25.9
+
 ## 2.25.8
 
 ### Patch Changes

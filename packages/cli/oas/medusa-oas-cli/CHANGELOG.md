@@ -1,5 +1,13 @@
 # @medusajs/oas-cli
 
+## 2.25.9
+
+### Patch Changes
+
+- Updated dependencies [[`c048af3`](https://github.com/medusajs/medusa/commit/c048af36d321f3190ac8d33c9148290aace7aaf2)]:
+  - @medusajs/utils@2.25.9
+  - @medusajs/medusa@2.25.9
+
 ## 2.25.8
 
 ### Patch Changes

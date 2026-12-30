@@ -1,5 +1,11 @@
 # @medusajs/types
 
+## 2.25.9
+
+### Patch Changes
+
+- [#18661](https://github.com/medusajs/medusa/pull/18661) [`39893b4`](https://github.com/medusajs/medusa/commit/39893b4ed6570be1cf7d5adc185360cf18d1d4b4) Thanks [@shahednasser](https://github.com/shahednasser)! - fix(cart,customer,order,settings,tax,types): support object and array inputs in the remaining update methods
+
 ## 2.25.8
 
 ### Patch Changes

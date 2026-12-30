@@ -1,5 +1,19 @@
 # @medusajs/cloud
 
+## 2.25.9
+
+### Patch Changes
+
+- Updated dependencies [[`087555d`](https://github.com/medusajs/medusa/commit/087555d2b042a8fff1edd8a28303c2251bb4a417)]:
+  - @medusajs/framework@2.25.9
+  - @medusajs/cli@2.25.9
+  - @medusajs/test-utils@2.25.9
+  - @medusajs/dashboard@2.25.9
+  - @medusajs/js-sdk@2.25.9
+  - @medusajs/admin-sdk@2.25.9
+  - @medusajs/icons@2.25.9
+  - @medusajs/ui@4.3.16
+
 ## 2.25.8
 
 ### Patch Changes
