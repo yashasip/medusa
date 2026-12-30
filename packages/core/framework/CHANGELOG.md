@@ -1,5 +1,21 @@
 # @medusajs/framework
 
+## 2.25.9
+
+### Patch Changes
+
+- [#18667](https://github.com/medusajs/medusa/pull/18667) [`087555d`](https://github.com/medusajs/medusa/commit/087555d2b042a8fff1edd8a28303c2251bb4a417) Thanks [@shahednasser](https://github.com/shahednasser)! - fix(framework): reject sessions of deleted users and customers
+
+- Updated dependencies [[`c048af3`](https://github.com/medusajs/medusa/commit/c048af36d321f3190ac8d33c9148290aace7aaf2), [`39893b4`](https://github.com/medusajs/medusa/commit/39893b4ed6570be1cf7d5adc185360cf18d1d4b4), [`859bf08`](https://github.com/medusajs/medusa/commit/859bf08512f5c2c0b75f8d4b1d0841d4fedba55e)]:
+  - @medusajs/utils@2.25.9
+  - @medusajs/types@2.25.9
+  - @medusajs/orchestration@2.25.9
+  - @medusajs/cli@2.25.9
+  - @medusajs/modules-sdk@2.25.9
+  - @medusajs/workflows-sdk@2.25.9
+  - @medusajs/deps@2.25.9
+  - @medusajs/telemetry@2.25.9
+
 ## 2.25.8
 
 ### Patch Changes

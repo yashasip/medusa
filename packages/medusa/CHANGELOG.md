@@ -1,5 +1,73 @@
 # Change Log
 
+## 2.25.9
+
+### Patch Changes
+
+- Updated dependencies [[`859bf08`](https://github.com/medusajs/medusa/commit/859bf08512f5c2c0b75f8d4b1d0841d4fedba55e), [`087555d`](https://github.com/medusajs/medusa/commit/087555d2b042a8fff1edd8a28303c2251bb4a417), [`39893b4`](https://github.com/medusajs/medusa/commit/39893b4ed6570be1cf7d5adc185360cf18d1d4b4)]:
+  - @medusajs/workflow-engine-redis@2.25.9
+  - @medusajs/framework@2.25.9
+  - @medusajs/cart@2.25.9
+  - @medusajs/customer@2.25.9
+  - @medusajs/order@2.25.9
+  - @medusajs/settings@2.25.9
+  - @medusajs/tax@2.25.9
+  - @medusajs/event-bus-postgres@2.25.9
+  - @medusajs/event-bus-redis@2.25.9
+  - @medusajs/bundler@2.25.9
+  - @medusajs/core-flows@2.25.9
+  - @medusajs/analytics@2.25.9
+  - @medusajs/api-key@2.25.9
+  - @medusajs/audit@2.25.9
+  - @medusajs/auth@2.25.9
+  - @medusajs/cache-inmemory@2.25.9
+  - @medusajs/cache-redis@2.25.9
+  - @medusajs/caching@2.25.9
+  - @medusajs/currency@2.25.9
+  - @medusajs/event-bus-local@2.25.9
+  - @medusajs/file@2.25.9
+  - @medusajs/fulfillment@2.25.9
+  - @medusajs/index@2.25.9
+  - @medusajs/inventory@2.25.9
+  - @medusajs/link-modules@2.25.9
+  - @medusajs/locking@2.25.9
+  - @medusajs/notification@2.25.9
+  - @medusajs/payment@2.25.9
+  - @medusajs/pricing@2.25.9
+  - @medusajs/product@2.25.9
+  - @medusajs/promotion@2.25.9
+  - @medusajs/analytics-local@2.25.9
+  - @medusajs/analytics-posthog@2.25.9
+  - @medusajs/auth-emailpass@2.25.9
+  - @medusajs/auth-github@2.25.9
+  - @medusajs/auth-google@2.25.9
+  - @medusajs/auth-oidc@2.25.9
+  - @medusajs/caching-redis@2.25.9
+  - @medusajs/file-local@2.25.9
+  - @medusajs/file-s3@2.25.9
+  - @medusajs/fulfillment-manual@2.25.9
+  - @medusajs/locking-postgres@2.25.9
+  - @medusajs/locking-redis@2.25.9
+  - @medusajs/notification-local@2.25.9
+  - @medusajs/notification-sendgrid@2.25.9
+  - @medusajs/payment-adyen@2.25.9
+  - @medusajs/payment-stripe@2.25.9
+  - @medusajs/search-postgres@2.25.9
+  - @medusajs/rbac@2.25.9
+  - @medusajs/region@2.25.9
+  - @medusajs/sales-channel@2.25.9
+  - @medusajs/search@2.25.9
+  - @medusajs/stock-location@2.25.9
+  - @medusajs/store@2.25.9
+  - @medusajs/translation@2.25.9
+  - @medusajs/user@2.25.9
+  - @medusajs/workflow-engine-inmemory@2.25.9
+  - @medusajs/workflows@2.25.9
+  - @medusajs/cloud@2.25.9
+  - @medusajs/draft-order@2.25.9
+  - @medusajs/admin-bundler@2.25.9
+  - @medusajs/telemetry@2.25.9
+
 ## 2.25.8
 
 ### Patch Changes
